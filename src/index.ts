@@ -1,7 +1,7 @@
 
 import type { Env } from "./types";
 
-const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fp8";
+const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fp8-fast";
 
 const SYSTEM_PROMPT = `
 You are the AI assistant on Muhammad Ishaq Abdullah's personal portfolio.
